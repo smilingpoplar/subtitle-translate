@@ -86,6 +86,8 @@ func initEnv() error {
 		if envfile != "" {
 			return fmt.Errorf("error loading envfile: %w", err)
 		}
+	} else if envfile == "" {
+		fmt.Fprintf(os.Stderr, "using env file: %s\n", path)
 	}
 	return nil
 }
