@@ -40,12 +40,8 @@ github.com/sashabaranov/go-openai v1.41.2 h1:vfPRBZNMpnqu8ELsclWcAvF19lDNgh1t6TV
 github.com/sashabaranov/go-openai v1.41.2/go.mod h1:lj5b/K+zjTSFxVLijLSTDZuP7adOgerWeFyZLUhAKRg=
 github.com/schollz/progressbar/v3 v3.18.0 h1:uXdoHABRFmNIjUfte/Ex7WtuyVslrw2wVPQmCN62HpA=
 github.com/schollz/progressbar/v3 v3.18.0/go.mod h1:IsO3lpbaGuzh8zIMzgY3+J8l4C8GjO0Y9S69eFvNsec=
-github.com/smilingpoplar/translate v0.0.0-20260130093129-479c8bf1b22d h1:gjs2bP6jcsks7sGyPr+y2dTcpj9TPdbBV6bzIpp8BWU=
-github.com/smilingpoplar/translate v0.0.0-20260130093129-479c8bf1b22d/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
-github.com/smilingpoplar/translate v0.0.0-20260217181014-0ea82af72c7e h1:KGkqhO2rNm58sNYWcdV3Xr4wkn+++2wwbI0eNXk3txo=
-github.com/smilingpoplar/translate v0.0.0-20260217181014-0ea82af72c7e/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
-github.com/smilingpoplar/translate v0.0.0-20260329165448-22656bb69da8 h1:wuLSPDXpqE685CMa55gwMFMXuCinSnGm+DHr/0Bfqz4=
-github.com/smilingpoplar/translate v0.0.0-20260329165448-22656bb69da8/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
+github.com/smilingpoplar/translate v0.0.0-20260404133744-dd7e89b029dd h1:sjsSq1clYZt2TzdJ9+QmrUz7h2GJqzqU4wL45qr49HQ=
+github.com/smilingpoplar/translate v0.0.0-20260404133744-dd7e89b029dd/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
 github.com/spf13/cobra v1.10.2 h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=
 github.com/spf13/cobra v1.10.2/go.mod h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiTUUS4=
 github.com/spf13/pflag v1.0.9/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
