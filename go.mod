@@ -6,7 +6,7 @@ require (
 	github.com/asticode/go-astisub v0.38.0
 	github.com/joho/godotenv v1.5.1
 	github.com/schollz/progressbar/v3 v3.18.0
-	github.com/smilingpoplar/translate v0.0.0-20260404133744-dd7e89b029dd
+	github.com/smilingpoplar/translate v0.0.0-20270101172407-f17fc6ba8f8a
 	github.com/spf13/cobra v1.10.2
 )
 

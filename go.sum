@@ -42,6 +42,8 @@ github.com/schollz/progressbar/v3 v3.18.0 h1:uXdoHABRFmNIjUfte/Ex7WtuyVslrw2wVPQ
 github.com/schollz/progressbar/v3 v3.18.0/go.mod h1:IsO3lpbaGuzh8zIMzgY3+J8l4C8GjO0Y9S69eFvNsec=
 github.com/smilingpoplar/translate v0.0.0-20260404133744-dd7e89b029dd h1:sjsSq1clYZt2TzdJ9+QmrUz7h2GJqzqU4wL45qr49HQ=
 github.com/smilingpoplar/translate v0.0.0-20260404133744-dd7e89b029dd/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
+github.com/smilingpoplar/translate v0.0.0-20270101172407-f17fc6ba8f8a h1:lxIjNRs3OQG95LGAI1vLf+9QdNtSmAKajkU44Rqrhkc=
+github.com/smilingpoplar/translate v0.0.0-20270101172407-f17fc6ba8f8a/go.mod h1:m84boZGu7tnpcYdVDHrU5gMk1ElvslA+Cwz3obR+/ZQ=
 github.com/spf13/cobra v1.10.2 h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=
 github.com/spf13/cobra v1.10.2/go.mod h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiTUUS4=
 github.com/spf13/pflag v1.0.9/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
